@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine's Day</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="w-full h-full bg-pink-200 flex items-center justify-center min-h-screen font-sans"
+  >
+    <div
+      class="w-[450px] h-[500px] p-6 bg-purple-100 rounded-xl shadow-xl text-center"
+    >
+      <div>
+        <!-- PAGE 1 -->
+        <div id="page1">
+          <h1 class="text-4xl font-bold mt-6">&#128149; Hey cutie &#128149;</h1>
+          <img
+            src="./assets/shy-cat.gif"
+            alt="Shy Cat"
+            class="mx-auto mb-4 w-48"
+          />
+          <button
+            onclick="showPage('page2')"
+            class="bg-pink-500 text-white px-8 py-4 rounded-lg hover:bg-pink-600 hover:px-10 hover:py-5 transition-all duration-300 ease-in-out mt-4"
+          >
+            What?
+          </button>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div id="page2" class="hidden">
+          <h1 class="text-3xl font-bold mt-6 mb-6">
+            Will you be my Valentine?
+          </h1>
+          <img
+            src="./assets/cat-holding-flower.jpg"
+            alt="Shy Cat"
+            class="mx-auto mb-4 w-60"
+          />
+          <button
+            onclick="showPage('page6')"
+            class="bg-green-500 text-white px-8 py-4 rounded-lg hover:bg-green-600 hover:px-10 hover:py-5 transition-all duration-300 ease-in-out mt-4"
+          >
+            YES 💕
+          </button>
+          <button
+            onclick="showPage('page3')"
+            class="bg-red-500 text-white px-8 py-4 rounded-lg hover:bg-red-600 hover:px-10 hover:py-5 transition-all duration-300 ease-in-out mt-4"
+          >
+            DILI KO!!!
+          </button>
+        </div>
+
+        <!-- PAGE 3 (NO response) -->
+        <div id="page3" class="hidden">
+          <h1 class="text-4xl font-bold mt-6 mb-6">Are you sure?</h1>
+          <img
+            src="./assets/sad-cat.gif"
+            alt="Sad Cat"
+            class="mx-auto mb-4 w-60"
+          />
+          <button
+            onclick="showPage('page6')"
+            class="bg-green-500 text-white px-8 py-4 rounded-lg hover:bg-green-600 hover:px-10 hover:py-5 transition-all duration-300 ease-in-out mt-4"
+          >
+            Give Chance
+          </button>
+          <button
+            onclick="showPage('page4')"
+            class="bg-red-500 text-white px-8 py-4 rounded-lg hover:bg-red-600 hover:px-10 hover:py-5 transition-all duration-300 ease-in-out mt-4"
+          >
+            Bahala ka dira 😤
+          </button>
+        </div>
+
+        <!-- PAGE 4 (Really NO?) -->
+        <div id="page4" class="hidden">
+          <h1 class="text-4xl font-bold mt-6 mb-6">Please?</h1>
+          <img
+            src="./assets/crying-cat.gif"
+            alt="Crying Cat"
+            class="mx-auto mb-4 w-60"
+          />
+          <button
+            onclick="showPage('page6')"
+            class="bg-green-500 text-white px-10 py-5 rounded-lg hover:bg-green-600 transition-all duration-300 ease-in-out mt-4 text-xl font-bold"
+          >
+            OK FINE, YES! 💕
+          </button>
+          <button
+            onclick="showPage('page5')"
+            class="bg-red-500 text-white px-8 py-4 rounded-lg hover:bg-red-600 hover:px-10 hover:py-5 transition-all duration-300 ease-in-out mt-4"
+          >
+            NO
+          </button>
+        </div>
+
+        <!-- PAGE 5 (Really NO?) -->
+        <div id="page5" class="hidden">
+          <h1 class="text-4xl font-bold mt-6 mb-6">
+            MWEHEHE wala kay no choice
+          </h1>
+          <img
+            src="./assets/muhehehe.gif"
+            alt="Crying Cat"
+            class="mx-auto mb-4 w-60"
+          />
+          <button
+            onclick="showPage('page6')"
+            class="bg-green-500 text-white px-10 py-5 rounded-lg hover:bg-green-600 transition-all duration-300 ease-in-out mt-4 text-xl font-bold"
+          >
+            OK FINE, YES! 💕
+          </button>
+        </div>
+
+        <!-- PAGE 6 (YES response) -->
+        <div id="page6" class="hidden">
+          <h1 class="text-5xl font-bold mt-2 mb-2">YAY! 🎉💖</h1>
+          <img
+            src="./assets/yippee-cat-kitty.gif"
+            alt="Happy Cat"
+            class="mx-auto mb-2 w-35"
+          />
+          <p class="text-2xl font-semibold text-pink-600">
+            I knew you'd say yes!
+          </p>
+          <p class="text-lg mt-4 mb-4">Happy Valentine's Day Love!</p>
+          <button
+            onclick="showPage('datePlan')"
+            class="bg-green-500 text-white px-10 py-5 rounded-lg hover:bg-green-600"
+          >
+            DATE PLAN
+          </button>
+        </div>
+
+        <!-- Date plan -->
+        <div id="datePlan" class="hidden">
+          <h1 class="text-3xl font-bold mt-6 mb-6 text-pink-600">
+            Our Date Plan 💕
+          </h1>
+          <div class="text-left space-y-3 text-lg">
+            <p>
+              <span class="font-semibold">Outfit:</span> Any color kay wala koy
+              red Y_Y
+            </p>
+            <p><span class="font-semibold">Kaon:</span> Jobiii</p>
+            <p><span class="font-semibold">PhotoBooth:</span> Sa emall</p>
+            <p>
+              <span class="font-semibold">After kaon:</span> mwuahmwuah chupchup
+              hehehe
+            </p>
+            <p><span class="font-semibold">Duwa:</span> magic chess HAHAHAHA</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
